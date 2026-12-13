@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bannerfall Tactics — 8 classes, 6 terrain maps, 9-mission campaign</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #141a24; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Bannerfall Tactics: a turn-based tactics game. Units act in initiative order on a grid; move with the blue overlay, strike with the red, and read the damage preview before confirming."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
